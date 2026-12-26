@@ -1,0 +1,12 @@
+{
+  "predictor": "Laplace posterior sd / prior sd",
+  "threshold": 0.52,
+  "selected_on": [
+    "sir2",
+    "sir_rep",
+    "sir_sus",
+    "lv_full",
+    "lv_prey"
+  ],
+  "criterion": "max Youden J for MAP-Laplace failure"
+}
