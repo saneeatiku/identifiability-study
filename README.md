@@ -42,4 +42,4 @@ machines and library versions.
 `src/idstudy/` methods, `scripts/` experiments and analysis, `results/` raw outputs and
 tables, `figures/`, `PROTOCOL.md` (committed before the main runs), `ETHICS.md`.
 
-Built with substantial AI assistance; see [ETHICS.md](ETHICS.md). MIT licence.
+MIT licence.
