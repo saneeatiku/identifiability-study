@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "When is mechanistic-model uncertainty honest? A systematic identifiability study"
+authors:
+  - family-names: Atiku
+    given-names: Abdullahi Sani
+date-released: 2026-12-26
+license: MIT
